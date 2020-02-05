@@ -12,7 +12,10 @@
 |10|What do you want your machine to have?|Paper holder,pen holder,ink holder|Function|
 |11|What is your budget?|Rs 3000 max|Constraint|
 |12|What duration do you want the sketch to complete?|Around 15 min|Constraint|
-|13|Any extra features?|It should be able to print the company logo after the completion of the sketch,It should have adjustable pen holder|Function|
+|13|Any extra features?|It should be able to print the company logo after the completion of the sketch, It should have adjustable pen holder|Function|
 |14|How much space is available for the bot?|60cmx60cmx60cm|Constraint|
 |15|What colours do you want your drawing to have?|Any color, but one color at a time|Function|
 |16|Any sort of alerts?|An alert after the completion of sketch|Function|
+
+## Problem Definition:
+###  Designing a semi automatic drawing bot which should be able to sketch any sort of art right from word form to portraits on A4 size sheet or sand paper and the bot should be motile. It should weigh about 3kg  with size 60cm*60cm and should be able to complete the sketch within 15 min. We need to build a design which can be completed within the next 3 months and also which falls under the budget of 3000 rupees. The bot should also include adjustable pen, paper, and ink holder with just one colour at a time. The company logo should be printed after the completion of each sketch and at the end it should give an alert sound of completion.
