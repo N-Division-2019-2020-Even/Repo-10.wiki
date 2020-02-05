@@ -12,9 +12,7 @@
 |10|What do you want your machine to have?|Paper holder,pen holder,ink holder|Function|
 |11|What is your budget?|Rs 3000 max|Constraint|
 |12|What duration do you want the sketch to complete?|Around 15 min|Constraint|
-|13|Any extra features?|It should be able to print the company logo after the completion of the sketch  
-It should have adjustable pen holder|Function
-Function|
-|14|How much space is available for the bot?|60*60*60cm|Constraint|
+|13|Any extra features?|It should be able to print the company logo after the completion of the sketch,It should have adjustable pen holder|Function|
+|14|How much space is available for the bot?|60cmx60cmx60cm|Constraint|
 |15|What colours do you want your drawing to have?|Any color, but one color at a time|Function|
 |16|Any sort of alerts?|An alert after the completion of sketch|Function|
