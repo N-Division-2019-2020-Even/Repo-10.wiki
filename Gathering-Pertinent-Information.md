@@ -38,6 +38,14 @@ There are many solutions with respect to the given need statement. There are pro
 ![](https://github.com/Ifra1308/Ifra/blob/master/download.jpg)
 
 ## 4.	Inventory and resource:
+|sl.no|Components/parts used|Mechanism/Principle identified|links|
+|-|-|-|-|
+|1|Arduino mega|Arduino is an open source microcontroller which can be programmed|www.forum.arduino.cc|
+|2|DC motor|electrical machine which converts electrical energy into mechanical energy Chassis|www.electronics-tutorials.com|
+|3|Servo motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com|
+|4|Stepper Motor|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
+|5|Stepper motor driver ULN2003|To drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com|
+|6|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer|www.techopedia.com|
 
 ## 5.	Solutions:
 The need statement has a few solutions that are already available in the market. Those solutions that directly link with the need statements are:
@@ -86,6 +94,15 @@ With Drawing Robot you can draw images on wall, panel or A4 paper. You can print
 4.Robokart
 
 ## 7.	Budget:
+|sl.no|Parts|Cost|
+|-|-|-|
+|1|Arduino & USB|920|
+|2|Stepper motor|235|
+|3|Servo motor|190|
+|4|Motor driver|220|
+|5|Other components|400|
+|Total|1965||
+
 
 
 
