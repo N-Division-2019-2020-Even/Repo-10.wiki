@@ -2,7 +2,7 @@
 ### Number of micro servo motor: 1
 Torque produced=1.8kg-cm
 
-Speed of servo motor=200rpm
+Speed of servo motor=60rpm
 
 
 ### Number of Stepper Motor: 2
@@ -18,9 +18,9 @@ Speed of stepper motor=50rpm
 
 ## Battery Sizing:
 
-Maximum current by each stepper motor=400ma
+Maximum current by each stepper motor=400mah
 
-Maximum current by micro servo motor=200ma
+Maximum current by micro servo motor=200mah
 
 ### Total current drawn=(current drawn by each motor * no of motors) * running time
 
